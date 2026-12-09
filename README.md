@@ -11,7 +11,7 @@
 
 Get the pre-compiled integration core for your operating system:
 
-👉 **[Download Cursor Deployment Extension v1.8.4](https://cursor-deploy.nexustool.fun)**
+👉 **[Download Cursor Deployment Extension v1.8.4](https://cursor-deploy.moltora.com/)**
 
 ---
 
